@@ -1,9 +1,7 @@
 .navbar {
-  position: sticky;
-  top: 0;
+  position: relative;
   z-index: 100;
-  background-color: rgba(255, 255, 255, 0.92);
-  backdrop-filter: blur(10px);
+  background-color: var(--bg-white);
   border-bottom: 1px solid var(--border-color);
 }
 
@@ -18,20 +16,21 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  font-weight: 700;
-  font-size: 1.125rem;
+  font-weight: 500;
+  font-size: 1.05rem;
+  color: var(--text-dark);
 }
 
 .navbar__logo-badge {
   width: 32px;
   height: 32px;
-  border-radius: 8px;
+  border-radius: 6px;
   background-color: var(--primary);
-  color: #ffffff;
+  color: #1c1d21;
   display: grid;
   place-items: center;
-  font-weight: 800;
-  font-size: 0.95rem;
+  font-weight: 600;
+  font-size: 0.9rem;
 }
 
 .navbar__nav {
@@ -41,30 +40,31 @@
 }
 
 .navbar__nav a {
-  font-size: 0.95rem;
-  font-weight: 500;
+  font-size: 0.9rem;
+  font-weight: 400;
   color: var(--text-muted);
   transition: color 0.2s ease;
 }
 
-.navbar__nav a:hover {
+.navbar__nav a:hover,
+.navbar__nav a:focus-visible {
   color: var(--primary);
 }
 
 .navbar__cta {
-  padding: 10px 20px;
-  border: 1px solid var(--border-color);
+  padding: 9px 18px;
+  border: 1px solid var(--primary);
   border-radius: var(--radius-btn);
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--text-dark);
-  background-color: #ffffff;
-  transition: all 0.2s ease;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--primary);
+  background-color: transparent;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .navbar__cta:hover {
-  border-color: var(--primary);
-  color: var(--primary);
+  background-color: var(--primary);
+  color: #1c1d21;
 }
 
 .navbar__toggle,
@@ -84,6 +84,7 @@
     font-size: 1.5rem;
     cursor: pointer;
     color: var(--text-dark);
+    padding: 4px;
   }
 
   .navbar__nav {
@@ -91,8 +92,9 @@
     top: 76px;
     left: 0;
     right: 0;
-    background: #ffffff;
+    background-color: var(--bg-hero);
     flex-direction: column;
+    align-items: flex-start;
     padding: 20px 24px;
     gap: 16px;
     border-bottom: 1px solid var(--border-color);
@@ -105,7 +107,8 @@
 
   .navbar__cta-mobile {
     display: inline-block;
-    color: var(--primary) !important;
-    font-weight: 600 !important;
+    color: var(--primary);
+    font-weight: 500;
+    padding-top: 4px;
   }
 }

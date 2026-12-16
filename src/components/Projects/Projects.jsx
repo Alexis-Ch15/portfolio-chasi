@@ -2,24 +2,22 @@ import './Projects.css';
 
 const projectsData = [
   {
-    tag: '01 · APLICACIÓN WEB',
-    title: 'Cotizador de desarrollo web',
+    title: 'Calculadora Freelancer',
     description:
       'Del prototipo en Figma a una arquitectura full stack para estimar costos y alcances de proyectos web.',
     stack: 'Figma · MERN',
     previewBg: '#d8d2ff',
     image: null, // Reemplaza con import cotizadorImg from '../../assets/cotizador.png'
-    repoUrl: 'https://github.com/AndersonEstrada-cisco/Licoreria-App',
+    repoUrl: 'https://github.com/Alexis-Ch15/Freelance-Calculadora',
   },
   {
-    tag: '02 · APLICACIÓN DE ESCRITORIO',
     title: 'Dashboard DonLiquox',
     description:
       'Sistema para controlar inventario, ventas y reportes, con persistencia relacional y arquitectura MVC con DAO.',
     stack: 'MVC · DAO · Base de datos relacional',
     previewBg: '#e2e6f3',
     image: null, // Reemplaza con import donLiquoxImg from '../../assets/donliquox.png'
-    repoUrl: 'https://github.com/Alexis-Ch15',
+    repoUrl: 'https://github.com/AndersonEstrada-cisco/Licoreria-App',
   },
 ];
 
@@ -27,8 +25,7 @@ export default function Projects() {
   return (
     <section id="proyectos" className="projects">
       <div className="container">
-        <span className="section-tag">01 / PORTAFOLIO</span>
-        <h2 className="section-title">Proyectos destacados</h2>
+        <h2 className="section-title">Proyectos</h2>
         <p className="section-subtitle">
           Dos proyectos que muestran cómo aplico el diseño y la arquitectura de software.
         </p>
@@ -50,7 +47,6 @@ export default function Projects() {
               </div>
 
               <div className="project-card__body">
-                <span className="project-card__tag">{project.tag}</span>
                 <h3 className="project-card__title">{project.title}</h3>
                 <p className="project-card__description">{project.description}</p>
                 <div className="project-card__footer">

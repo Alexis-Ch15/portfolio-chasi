@@ -16,10 +16,10 @@ export default function Hero() {
             <a href="#proyectos" className="btn btn--primary">
               Ver proyectos
             </a>
-            <a href="#contacto" className="btn btn--outline">
-              Contáctame
-            </a>
           </div>
+        </div>
+        <div>
+          
         </div>
       </div>
     </section>

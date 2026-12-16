@@ -11,7 +11,7 @@
 }
 
 .skill-card {
-  background-color: #ffffff;
+  background-color: var(--bg-hero);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-card);
   padding: 24px;
@@ -20,32 +20,34 @@
 
 .skill-card:hover {
   border-color: var(--primary);
-  transform: translateY(-3px);
+  transform: translateY(-2px);
 }
 
 .skill-card__icon {
   width: 40px;
   height: 40px;
-  border-radius: 10px;
+  border-radius: 8px;
   background-color: var(--primary-light);
   color: var(--primary);
+  border: 1px solid rgba(201, 150, 59, 0.25);
   display: grid;
   place-items: center;
-  font-size: 1.15rem;
-  font-weight: 700;
+  font-size: 1.05rem;
+  font-weight: 600;
   margin-bottom: 18px;
 }
 
 .skill-card__title {
-  font-size: 1.02rem;
-  font-weight: 700;
+  font-size: 0.98rem;
+  font-weight: 500;
   color: var(--text-dark);
   margin-bottom: 10px;
   line-height: 1.35;
 }
 
 .skill-card__description {
-  font-size: 0.88rem;
+  font-size: 0.86rem;
+  font-weight: 300;
   line-height: 1.6;
   color: var(--text-muted);
 }
@@ -55,14 +57,14 @@
 }
 
 .tech-strip__title {
-  font-size: 1rem;
-  font-weight: 700;
+  font-size: 0.95rem;
+  font-weight: 500;
   color: var(--text-dark);
   margin-bottom: 14px;
 }
 
 .tech-strip__box {
-  background-color: #ffffff;
+  background-color: var(--bg-hero);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-card);
   padding: 22px 28px;
@@ -83,16 +85,25 @@
 .tech-item__badge {
   width: 44px;
   height: 44px;
-  border-radius: 10px;
+  border-radius: 8px;
+  background-color: var(--bg-white);
+  color: var(--text-dark);
+  border: 1px solid var(--border-color);
   display: grid;
   place-items: center;
-  font-size: 0.78rem;
-  font-weight: 800;
+  font-size: 0.76rem;
+  font-weight: 600;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.tech-item:hover .tech-item__badge {
+  border-color: var(--primary);
+  color: var(--primary);
 }
 
 .tech-item__label {
   font-size: 0.72rem;
-  font-weight: 600;
+  font-weight: 400;
   color: var(--text-muted);
 }
 
@@ -103,11 +114,16 @@
 }
 
 @media (max-width: 560px) {
+  .skills {
+    padding: 72px 0;
+  }
+
   .skills__grid {
     grid-template-columns: 1fr;
   }
 
   .tech-strip__box {
     justify-content: center;
+    padding: 20px;
   }
 }
