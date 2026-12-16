@@ -8,8 +8,7 @@ export default function Navbar() {
     <header className="navbar">
       <div className="container navbar__content">
         <a href="#inicio" className="navbar__brand">
-          <span className="navbar__logo-badge">A</span>
-          <span className="navbar__logo-text">Alexis</span>
+          <span className="navbar__logo-text">Alexis Chasi</span>
         </a>
 
         <button
