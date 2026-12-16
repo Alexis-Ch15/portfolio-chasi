@@ -19,7 +19,6 @@ export default function About() {
         </div>
 
         <div className="about__content">
-          <span className="section-tag">03 / PERFIL</span>
           <h2 className="section-title">Sobre mí</h2>
           <p className="about__paragraph">
             Estudio Tecnología Superior en Desarrollo de Software en la Escuela Politécnica Nacional
