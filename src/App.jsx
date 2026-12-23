@@ -1,21 +1,17 @@
-import Navbar from './components/Navbar/Navbar';
-import Hero from './components/Hero/Hero';
-import Proyects from './components/Projects/Projects';
-import Skills from './components/Skills/Skills';
-import About from './components/About/About';
-import Footer from './components/Footer/Footer';
+import Dashboard from "./pages/Dashboard/Dashboard";
+import Landing from "./pages/Landing";
+import { BrowserRouter, Routes, Route } from "react-router";
+import Login from "./pages/Login/Login";
 
-export default function App() {
-  return (
-    <>
-      <Navbar />
-      <main>
-        <Hero />
-        <Proyects />
-        <Skills />
-        <About />
-      </main>
-      <Footer />
-    </>
-  );
+const App = () => {
+  return(
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Landing />} />
+        <Route path="/dashboard" element={<Dashboard/>}/>
+        <Route path="/login" element={<Login/>}/>
+      </Routes>
+    </BrowserRouter>
+  )
 }
+export default App

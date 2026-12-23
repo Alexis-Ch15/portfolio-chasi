@@ -1,20 +1,28 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 :root {
-  --primary: #e2ba74;
-  --primary-hover: #d19c40;
-  --primary-light: #2d281e;
-  --secondary: #5e7482;
-  --portfolio: #2c2d31;
-  --bg-hero: #26272b;
-  --bg-skills: #2b2c30;
-  --bg-white: #232428;
-  --bg-dark: #1d1e22;
-  --text-dark: #d4d6dc;
-  --text-muted: #8b8f99;
-  --border-color: #383a40;
-  --radius-card: 12px;
-  --radius-btn: 6px;
+  --primary: #ffffff;
+  --primary-hover: #e5e5e5;
+  --primary-light: rgba(255, 255, 255, 0.08);
+  --secondary: rgba(255, 255, 255, 0.05);
+
+  --bg-gradient: linear-gradient(180deg, #565656 0%, #3a3a3a 42%, #181818 100%);
+  --portfolio: #262626;
+  --bg-hero: transparent;
+  --bg-skills: rgba(255, 255, 255, 0.02);
+  --bg-white: #1e1e1e;
+  --bg-dark: #141414;
+  --surface: rgba(255, 255, 255, 0.04);
+  --surface-hover: rgba(255, 255, 255, 0.09);
+
+  --text-dark: rgba(255, 255, 255, 0.92);
+  --text-muted: rgba(255, 255, 255, 0.55);
+
+  --border-color: rgba(255, 255, 255, 0.22);
+  --border-strong: rgba(255, 255, 255, 0.8);
+
+  --radius-card: 0px;
+  --radius-btn: 0px;
   --container-max: 1140px;
 }
 
@@ -30,17 +38,19 @@
 
 html {
   scroll-behavior: smooth;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
   color: var(--text-dark);
-  background-color: var(--bg-white);
+  background-color: var(--bg-dark);
 }
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  min-height: 100vh;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
   font-weight: 400;
   line-height: 1.55;
   color: var(--text-dark);
-  background-color: var(--bg-white);
+  background: var(--bg-gradient);
+  background-attachment: fixed;
 }
 
 .container {
@@ -53,16 +63,16 @@ body {
   display: inline-block;
   font-size: 0.72rem;
   font-weight: 500;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--primary);
+  color: var(--text-muted);
   margin-bottom: 10px;
 }
 
 .section-title {
   font-size: 2rem;
   font-weight: 400;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.04em;
   color: var(--text-dark);
   line-height: 1.25;
   margin-bottom: 12px;
@@ -80,44 +90,45 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 11px 24px;
+  padding: 12px 28px;
   border-radius: var(--radius-btn);
-  font-size: 0.88rem;
-  font-weight: 500;
-  letter-spacing: 0.02em;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
   cursor: pointer;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .btn:focus-visible {
-  outline: 2px solid var(--primary);
+  outline: 1.5px solid var(--border-strong);
   outline-offset: 2px;
 }
 
 .btn--primary {
-  background-color: var(--primary);
-  color: #1c1d21;
-  border: 1px solid var(--primary);
+  background-color: var(--surface);
+  color: var(--primary);
+  border: 1.5px solid var(--border-strong);
 }
 
 .btn--primary:hover {
-  background-color: var(--primary-hover);
-  border-color: var(--primary-hover);
+  background-color: var(--primary);
+  color: #181818;
+  border-color: var(--primary);
 }
-
 
 .btn__light {
   display: inline-flex;
   width: fit-content;
-  background-color: var(--secondary);
+  background-color: transparent;
   border: 1px solid var(--border-color);
   color: var(--text-dark);
-  border-radius: 999px;
-  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+  border-radius: var(--radius-btn);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .btn__light:hover {
-  background-color: transparent;
-  border-color: var(--primary);
+  background-color: var(--surface-hover);
+  border-color: var(--border-strong);
   color: var(--primary);
 }

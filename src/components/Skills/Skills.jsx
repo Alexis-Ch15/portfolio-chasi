@@ -1,66 +1,60 @@
-import './Skills.css';
-
-const skillCards = [
-  {
-    title: 'Desarrollo web full stack',
-    description:
-      'Creación de interfaces responsivas, consumo y diseño de APIs REST y aplicaciones web modernas.',
-  },
-  {
-    title: 'Backend y bases de datos',
-    description:
-      'Modelado relacional y documental, consultas SQL, lógica de negocio y aplicaciones de escritorio.',
-  },
-  {
-    title: 'Datos y automatización',
-    description:
-      'Limpieza y procesamiento de datos, generación de KPIs, visualización y scripts de utilidad.',
-  },
-  {
-    title: 'IoT, redes e infraestructura',
-    description:
-      'Prototipado de monitoreo con sensores, servidores locales en Linux, control de versiones y despliegue.',
-  },
+import { FaReact, FaNodeJs, FaGitAlt,FaJava,FaGithub,FaHtml5,FaCss3,FaPython } from 'react-icons/fa';
+import { SiPostgresql,SiMongodb,SiExpressdotcom  } from 'react-icons/si';
+import './Skills.css'
+const tecnologias = [
+  { nombre: 'React', Icono: FaReact },
+  { nombre: 'Node.js', Icono: FaNodeJs },
+  { nombre: 'Java',Icono:FaJava},
+  { nombre:'Python',Icono:FaPython},
+  { nombre: 'Html',Icono:FaHtml5},
+  { nombre: 'Css', Icono:FaCss3},
+  { nombre: 'PostgreSQL', Icono: SiPostgresql },
+  { nombre: 'MongoDB',Icono:SiMongodb},
+  { nombre: 'Express',Icono:SiExpressdotcom},
+  { nombre: 'Git', Icono: FaGitAlt },
+  { nombre: 'Git-hub',Icono: FaGithub}
 ];
 
-const technologies = [
-  { name: 'HTML5'},
-  { name: 'CSS3' },
-  { name: 'JavaScript'},
-  { name: 'React' },
-  { name: 'Node.js'},
-  { name: 'PostgreSQL'},
-  { name: 'MongoDB' },
-  { name: 'Java' },
-  { name: 'Python', color: '#3776AB', short: 'Py' },
-];
+const Skills = () => {
+  return(
+    <div id='skills' className='skills__container '>
 
-export default function Skills() {
-  return (
-    <section id="habilidades" className="skills">
-      <div className="container">
-        <span className="section-tag">02 / HABILIDADES</span>
-        <h2 className="section-title">Lo que sé hacer</h2>
+        <h2 className='skills__title'>Habilidades</h2>
 
-        <div className="skills__grid">
-          {skillCards.map((card, index) => (
-            <div key={index} className="skill-card">
-              <h3 className="skill-card__title">{card.title}</h3>
-              <p className="skill-card__description">{card.description}</p>
-            </div>
-          ))}
+      <div className='Cards'>
+        <div className='Card'>
+          <h3 className='title__card'>Desarrollo web full stack</h3>
+          <p className='description__card'>Creación de interfaces responsivas, consumo y diseño de APIs REST y aplicaciones web modernas.</p>
         </div>
-
-        <div className="tech-strip">
-          <h3 className="tech-strip__title">Tecnologías</h3>
-          <div className="tech-strip__box">
-            {technologies.map((tech, index) => (
-              <div key={index} className="tech-item" title={tech.name}>
-              </div>
-            ))}
-          </div>
+        <div className='Card'>
+          <h3 className='title__card'>Backend y bases de datos</h3>
+          <p className='description__card'>Modelado relacional y documental, consultas SQL, lógica de negocio y aplicaciones de escritorio.</p>
+        </div>
+        <div className='Card'>
+          <h3 className='title__card'>Datos y automatización</h3>
+          <p className='description__card'>Limpieza y procesamiento de datos, generación de KPIs, visualización y scripts de utilidad.</p>
+        </div>
+        <div className='Card'>
+          <h3 className='title__card'>Datos y automatización</h3>
+          <p className='description__card'>Limpieza y procesamiento de datos, generación de KPIs, visualización y scripts de utilidad.</p>
+        </div>
+        <div className='Card'>
+          <h3 className='title__card'>IoT, redes e infraestructura</h3>
+          <p className='description__card'>Prototipado de monitoreo con sensores, servidores locales en Linux, control de versiones y despliegue.</p>
         </div>
       </div>
-    </section>
-  );
+      <div className="skills__tecnologias">
+        <h2>Tecnologias</h2>
+        <ul className="hab-list" aria-label="Tecnologías">
+          {tecnologias.map(({ nombre, Icono }) => (
+            <li key={nombre} className="hab" title={nombre}>
+              <Icono size={48} aria-hidden="true" />
+              <span>{nombre}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  )
 }
+export default Skills

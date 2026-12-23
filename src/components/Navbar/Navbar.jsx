@@ -1,37 +1,30 @@
-import { useState } from 'react';
-import './Navbar.css';
-
-export default function Navbar() {
-  const [menuOpen, setMenuOpen] = useState(false);
-
-  return (
-    <header className="navbar">
-      <div className="container navbar__content">
-        <a href="#inicio" className="navbar__brand">
-          <span className="navbar__logo-text">Alexis Chasi</span>
-        </a>
-
-        <button
-          className="navbar__toggle"
-          aria-label="Abrir menú"
-          onClick={() => setMenuOpen(!menuOpen)}
-        >
-          ☰
-        </button>
-
-        <nav className={`navbar__nav ${menuOpen ? 'is-open' : ''}`}>
-          <a href="#proyectos" onClick={() => setMenuOpen(false)}>Proyectos</a>
-          <a href="#habilidades" onClick={() => setMenuOpen(false)}>Habilidades</a>
-          <a href="#sobre-mi" onClick={() => setMenuOpen(false)}>Sobre mí</a>
-          <a href="#contacto" className="navbar__cta-mobile" onClick={() => setMenuOpen(false)}>
-            Contacto
-          </a>
-        </nav>
-
-        <a href="#contacto" className="navbar__cta">
-          Contacto
-        </a>
+import { Link } from "react-router";
+import "./Navbar.css"
+const Navbar = () => {
+  return(
+    <nav className="nav_container">
+      <div className="nav_log">Alexis Chasi</div>
+      <div className="nav_content">
+        <ul>
+          <li className="un">
+            <a href="#proyectos">Proyectos</a></li>
+          <li className="un">
+            <a href="#skills">Habilidades</a></li>
+          <li className="un">
+            <a href="#about">Sobre MI</a></li>
+          <li className="un">
+            <a href="#contacto">Contacto</a></li>
+        </ul>
       </div>
-    </header>
-  );
+      <div className="nav_actions">
+        <div className="nav_botton">
+          <Link to="/login">Login</Link>
+        </div>
+        <div className="nav_botton">
+          <Link to="/dashboard">Dashboard</Link>
+        </div>
+      </div>
+    </nav>
+  )
 }
+export default Navbar

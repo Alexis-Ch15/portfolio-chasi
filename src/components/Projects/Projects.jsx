@@ -1,4 +1,6 @@
 import './Projects.css';
+import proyecto1 from '../../assets/Proyecto1.png'
+import proyecto2 from '../../assets/Proyecto2.jpg'
 
 const projectsData = [
   {
@@ -7,7 +9,7 @@ const projectsData = [
       'Del prototipo en Figma a una arquitectura full stack para estimar costos y alcances de proyectos web.',
     stack: 'Figma · MERN',
     previewBg: '#d8d2ff',
-    image: null, // Reemplaza con import cotizadorImg from '../../assets/cotizador.png'
+    image: proyecto1, 
     repoUrl: 'https://github.com/Alexis-Ch15/Freelance-Calculadora',
   },
   {
@@ -16,7 +18,7 @@ const projectsData = [
       'Sistema para controlar inventario, ventas y reportes, con persistencia relacional y arquitectura MVC con DAO.',
     stack: 'MVC · DAO · Base de datos relacional',
     previewBg: '#e2e6f3',
-    image: null, // Reemplaza con import donLiquoxImg from '../../assets/donliquox.png'
+    image: proyecto2, 
     repoUrl: 'https://github.com/AndersonEstrada-cisco/Licoreria-App',
   },
 ];

@@ -1,27 +1,23 @@
-import './Hero.css';
-
-export default function Hero() {
-  return (
-    <section id="inicio" className="hero">
-      <div className="container hero__grid">
-        <div className="hero__info">
-          <span className="section-tag">HOLA, SOY ALEXIS</span>
-          <h1 className="hero__title">
-            Desarrollador de software <span>full stack</span>
-          </h1>
-          <p className="hero__description">
-            Estudio Desarrollo de Software en la EPN y desarrollo aplicaciones web y sistemas con bases de datos.
-          </p>
-          <div className="hero__actions">
-            <a href="#proyectos" className="btn btn--primary">
-              Ver proyectos
-            </a>
-          </div>
+import './Hero.css'
+import hero from '../../assets/!Hero!.jpeg'
+const Hero = () => {
+  return(
+    <header>
+      <div className="hero__container">
+        <div className="hero__izquierdo">
+          <h3 className="soy">Hola Soy Alexis</h3>
+          <h1 className="hero_title">Desarrollador de software <span>full stack</span></h1>
+          <p className="hero_description">Estudio Desarrollo de Software en la EPN y desarrollo aplicaciones web y sistemas con bases de datos.</p>
+          <button className='btn_proyectos'>
+            <a href="#proyectos">Proyectos</a>
+            </button>
         </div>
-        <div>
-          
+        <div className="hero__derecho">
+          <img src={hero} className="hero__imagen" alt="imagen" />
         </div>
       </div>
-    </section>
-  );
+      
+    </header>
+  )
 }
+export default Hero
