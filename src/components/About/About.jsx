@@ -1,5 +1,5 @@
 import './About.css'
-import about from '../../assets/about.jpeg'
+import about from '../../assets/About.jpeg'
 const About = () => {
   return(
     <div className='about__container' id='about'>
